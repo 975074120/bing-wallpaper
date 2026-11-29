@@ -6,6 +6,8 @@
 
 ## 最近壁纸
 
+![](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-11-30 [download 4k](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
+
 ![](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-11-29 [download 4k](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
 ![](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-11-28 [download 4k](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
@@ -24,8 +26,6 @@
 
 ![](https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-11-21 [download 4k](https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
-![](https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-11-20 [download 4k](https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
-
 
 ---
-*总共 1404 张壁纸，每日自动更新*
+*总共 1405 张壁纸，每日自动更新*
