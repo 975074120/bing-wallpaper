@@ -6,6 +6,8 @@
 
 ## 最近壁纸
 
+![](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-04 [download 4k](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
+
 ![](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-03 [download 4k](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
 ![](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-02 [download 4k](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
@@ -24,8 +26,6 @@
 
 ![](https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-11-25 [download 4k](https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
-![](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-11-24 [download 4k](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
-
 
 ---
-*总共 1408 张壁纸，每日自动更新*
+*总共 1409 张壁纸，每日自动更新*
