@@ -6,6 +6,8 @@
 
 ## 最近壁纸
 
+![](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-11 [download 4k](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
+
 ![](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-10 [download 4k](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
 ![](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-09 [download 4k](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
@@ -24,8 +26,6 @@
 
 ![](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-02 [download 4k](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
-![](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-01 [download 4k](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
-
 
 ---
-*总共 2131 张壁纸，每日自动更新*
+*总共 2132 张壁纸，每日自动更新*
