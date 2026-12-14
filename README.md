@@ -6,6 +6,8 @@
 
 ## 最近壁纸
 
+![](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-15 [download 4k](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
+
 ![](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-14 [download 4k](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
 ![](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-13 [download 4k](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
@@ -24,8 +26,6 @@
 
 ![](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-06 [download 4k](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
-![](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-05 [download 4k](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
-
 
 ---
-*总共 2135 张壁纸，每日自动更新*
+*总共 2136 张壁纸，每日自动更新*
