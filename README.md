@@ -6,6 +6,8 @@
 
 ## 最近壁纸
 
+![](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-19 [download 4k](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
+
 ![](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-18 [download 4k](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
 ![](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-17 [download 4k](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
@@ -24,8 +26,6 @@
 
 ![](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-10 [download 4k](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
-![](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-09 [download 4k](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
-
 
 ---
-*总共 2139 张壁纸，每日自动更新*
+*总共 2140 张壁纸，每日自动更新*
