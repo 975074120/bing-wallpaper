@@ -6,6 +6,8 @@
 
 ## 最近壁纸
 
+![](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-25 [download 4k](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
+
 ![](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-24 [download 4k](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
 ![](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-23 [download 4k](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
@@ -24,8 +26,6 @@
 
 ![](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-16 [download 4k](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
-![](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-15 [download 4k](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
-
 
 ---
-*总共 1429 张壁纸，每日自动更新*
+*总共 1430 张壁纸，每日自动更新*
