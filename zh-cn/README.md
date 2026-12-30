@@ -6,6 +6,8 @@
 
 ## 最近壁纸
 
+![](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-31 [download 4k](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
+
 ![](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-30 [download 4k](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
 ![](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-29 [download 4k](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
@@ -24,8 +26,6 @@
 
 ![](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-22 [download 4k](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
-![](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-21 [download 4k](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
-
 
 ---
-*总共 1435 张壁纸，每日自动更新*
+*总共 1436 张壁纸，每日自动更新*
